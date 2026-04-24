@@ -1,0 +1,21 @@
+[
+  {
+    "role": "backend",
+    "level": "mid",
+    "question": "解释一下什么是 Redis 缓存穿透？如何解决？",
+    "tags": ["redis", "cache"]
+  },
+  {
+    "role": "backend",
+    "level": "mid",
+    "question": "谈谈你对数据库索引 B+ 树的理解，以及为什么常用 B+ 树而不是 B 树？",
+    "tags": ["database", "index"]
+  },
+  {
+    "role": "backend",
+    "level": "mid",
+    "question": "Java 或 Python 里常见的多线程问题有哪些？如何避免死锁？",
+    "tags": ["concurrency", "multithreading"]
+  }
+]
+
